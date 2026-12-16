@@ -359,4 +359,4 @@ not redistributable under MIT. To build the URAMSES models here, get them from
 
 RamsesNN was originally developed by **Bruno Gelfort** (MSc thesis, ETH Zurich, 2025). It is maintained by the [Sustainable Power Systems Laboratory (SPS-L)](https://sps-lab.org/) at the Cyprus University of Technology, under the direction of Dr. Petros Aristidou.
 
-**Contact:** info@sps-lab.org, [https://sps-lab.org](https://sps-lab.org)
+**Contact:** stepss@sps-lab.org, [https://sps-lab.org](https://sps-lab.org)
