@@ -20,7 +20,6 @@
 !  Author: Sustainable Power Systems Lab (SPSL)
 !  Contact: stepss@sps-lab.org
 !  Web: https://sps-lab.org
-!  Last modified: 2025-01-21
 
 module inj_norton_mod
     use iso_fortran_env, only: real64, int32

@@ -35,7 +35,7 @@ module reader
 
     contains
 
-    !Has been changed: now add arguments for model name: onnxModel_<model_name>.txt and onnxWeights_<model_name>.txt
+    ! Reads onnxModel_<model_name>.txt and onnxWeights_<model_name>.txt
     subroutine initialize_nnx(model_name)
         character(len=100), intent(in) :: model_name
         character(len=100) :: model_file_name, weights_file_name
@@ -48,7 +48,6 @@ module reader
         ALLOCATE(addLayers(0))
         ALLOCATE(reshapeLayers(0))
         
-        ! The following has been changed to include model_name in the file names
         model_file_name   = "onnxModel_"   // trim(adjustl(model_name)) // ".txt"
         weights_file_name = "onnxWeights_" // trim(adjustl(model_name)) // ".txt"
 
